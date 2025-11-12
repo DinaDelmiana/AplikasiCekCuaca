@@ -21,7 +21,7 @@ public class CekCuacaHelper {
 
         // URL API global, lang=id untuk bahasa Indonesia tetap bisa
         String urlString = "https://api.openweathermap.org/data/2.5/weather?q="
-                            + kotaUrl + "&units=metric&appid=" + API_KEY + "&lang=id";
+                            + kotaUrl + "&units=metric&appid=" + API_KEY + "&lang=en";
 
         URL url = new URL(urlString);
         HttpURLConnection conn = (HttpURLConnection) url.openConnection();
